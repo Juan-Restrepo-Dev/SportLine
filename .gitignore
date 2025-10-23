@@ -1,0 +1,32 @@
+# Directorio de dependencias de Node
+node_modules/
+
+# Archivos de entorno y de configuración local
+.env
+.env.local
+.env.*.local
+
+# Archivos de depuración y logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+.eslintcache
+
+# Archivos generados por TypeScript
+# Ignora el directorio de salida de la compilación (por defecto es 'dist')
+dist/
+build/
+
+# Archivos de Visual Studio Code
+.vscode/
+
+# Historial de la consola de Node
+.node_repl_history
+
+# Cobertura de pruebas
+coverage/
+
+# Archivos de OS
+.DS_Store
+Thumbs.dbo

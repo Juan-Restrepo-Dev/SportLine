@@ -1,0 +1,32 @@
+{
+  "name": "sportline",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Juan-Restrepo-Dev/SportLine#readme",
+  "bugs": {
+    "url": "https://github.com/Juan-Restrepo-Dev/SportLine/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Juan-Restrepo-Dev/SportLine.git"
+  },
+  "license": "ISC",
+  "author": "juan restrepo",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "ts-node src/main.ts"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
