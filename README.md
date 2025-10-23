@@ -1,0 +1,9 @@
+PORT=3000
+DB_HOST=localhost
+DB_PORT=5432
+DB_USER=postgres
+DB_PASSWORD=postgres
+DB_NAME=sportline
+JWT_SECRET=supersecret
+JWT_EXPIRES_IN=1d
+BCRYPT_SALT_ROUNDS=10
